@@ -141,7 +141,7 @@ def build_svg(theme="dark"):
         tspans = []
         for i, line in enumerate(lines):
             if line:
-                esc = html.escape(line)
+                esc = html.escape(line).replace(" ", "&#160;")
                 tspans.append(f'<tspan x="{torus_x}" y="{torus_y0 + i * torus_dy:.1f}">{esc}</tspan>')
         frame_groups.append(f'<text class="r f f{k}" xml:space="preserve">{"".join(tspans)}</text>')
 
@@ -168,7 +168,7 @@ def build_svg(theme="dark"):
 <text x="40" y="530" fill="{fg}">exploring strange spaces...</text>
 <text x="40" y="551" xml:space="preserve"><tspan fill="{fg}">connecting an isolated world...  </tspan><tspan fill="{bar_filled}">███████</tspan><tspan fill="{bar_empty}">░░░</tspan><tspan fill="{accent}" font-weight="600">  ∞</tspan></text>
 <text x="40" y="572" xml:space="preserve"><tspan fill="{ok_color}">[log]</tspan><tspan fill="{fg_muted}"> camera ready; trail recorded</tspan></text>
-<text x="24" y="594" xml:space="preserve"><tspan fill="{prompt}" font-weight="600">tianbaidi@world</tspan><tspan fill="{fg_muted}">:</tspan><tspan fill="{accent}">~</tspan><tspan fill="{fg_muted}">$ </tspan><tspan fill="{cmd}"></tspan><tspan fill="{accent}" class="c">█</tspan></text>
+<text x="24" y="594" xml:space="preserve"><tspan fill="{prompt}" font-weight="600">tianbaidi@world</tspan><tspan fill="{fg_muted}">:</tspan><tspan fill="{accent}">~</tspan><tspan fill="{fg_muted}">$ </tspan><tspan fill="{accent}" class="c">█</tspan></text>
 </svg>
 '''
     return svg
