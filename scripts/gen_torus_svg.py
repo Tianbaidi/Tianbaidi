@@ -158,7 +158,7 @@ def build_svg(theme="dark"):
 <text x="589" y="24" class="s" fill="{online_color}">[ ONLINE ]</text>
 <text x="24" y="68" xml:space="preserve"><tspan fill="{prompt}" font-weight="600">tianbaidi@world</tspan><tspan fill="{fg_muted}">:</tspan><tspan fill="{accent}">~</tspan><tspan fill="{fg_muted}">$ </tspan><tspan fill="{cmd}">whoami</tspan></text>
 <text x="40" y="96" fill="{fg_bright}" font-weight="600">Zhan Yang / Tianbaidi</text>
-<text x="40" y="117" fill="{fg}">mathematics · topology · AI</text>
+<text x="40" y="117" fill="{fg}">mathematics · topology · geometry </text>
 <text x="40" y="138" fill="{fg_muted}">hiking · photography</text>
 <text x="40" y="166" xml:space="preserve"><tspan fill="{ok_color}" font-weight="600">[ OK ]</tspan><tspan fill="{fg}"> analysis   </tspan><tspan fill="{ok_color}" font-weight="600">[ OK ]</tspan><tspan fill="{fg}"> geometry   </tspan><tspan fill="{ok_color}" font-weight="600">[ OK ]</tspan><tspan fill="{fg}"> topology</tspan></text>
 <text x="40" y="187" xml:space="preserve"><tspan fill="{warn_color}" font-weight="600">[ .. ]</tspan><tspan fill="{fg_muted}"> world</tspan></text>
